@@ -1,0 +1,420 @@
+{
+  "type": "folder",
+  "title": "Design",
+  "children": [
+    {
+      "type": "folder",
+      "title": "CSS",
+      "children": [
+        {
+          "type": "bookmark",
+          "title": "Writing CSS - Compiled CSS-in-JS",
+          "url": "https://compiledcssinjs.com/docs/writing-css"
+        },
+        {
+          "type": "bookmark",
+          "title": "csstree/csstree: A tool set for CSS including fast detailed parser, walker, generator and lexer based on W3C specs and browser implementations",
+          "url": "https://github.com/csstree/csstree"
+        },
+        {
+          "type": "bookmark",
+          "title": "Styling | Yoga",
+          "url": "https://www.yogalayout.dev/docs/styling/"
+        },
+        {
+          "type": "bookmark",
+          "title": "DioxusLabs/taffy: A high performance rust-powered UI layout library",
+          "url": "https://github.com/DioxusLabs/taffy"
+        },
+        {
+          "type": "bookmark",
+          "title": "ritz078/transform: A polyglot web converter.",
+          "url": "https://github.com/ritz078/transform"
+        }
+      ]
+    },
+    {
+      "type": "folder",
+      "title": "Components",
+      "children": [
+        {
+          "type": "bookmark",
+          "title": "Floating UI - Create tooltips, popovers, dropdowns, and more",
+          "url": "https://floating-ui.com/?utm_source=popper.js.org"
+        },
+        {
+          "type": "bookmark",
+          "title": "floating-ui/popper.js.org: 🍿🦉Website and Documentation for Popper and friends",
+          "url": "https://github.com/floating-ui/popper.js.org"
+        }
+      ]
+    },
+    {
+      "type": "folder",
+      "title": "Figma to Code",
+      "children": [
+        {
+          "type": "bookmark",
+          "title": "functional-ui/functional-ui-kit: Precise Figma & React components. Packed with best practices, unified prop names & consistent design and code.",
+          "url": "https://github.com/functional-ui/functional-ui-kit"
+        },
+        {
+          "type": "bookmark",
+          "title": "figma/sds: Simple Design System (SDS) is a base design system that shows how Figma’s Variables, Styles, Components, and Code Connect can be used alongside a React codebase to form a complete picture of a responsive web design system.",
+          "url": "https://github.com/figma/sds"
+        },
+        {
+          "type": "bookmark",
+          "title": "figma/plugin-resources: A collection of open source plugins, widgets and other resources for Figma + FigJam that have been shared on GitHub.",
+          "url": "https://github.com/figma/plugin-resources"
+        },
+        {
+          "type": "bookmark",
+          "title": "klaufel/awesome-design-systems: 📒 A curated list of bookmarks, resources and articles about design systems focused on developers.",
+          "url": "https://github.com/klaufel/awesome-design-systems"
+        },
+        {
+          "type": "bookmark",
+          "title": "storybookjs/addon-designs: A Storybook addon that embeds Figma, websites, or images in the addon panel.",
+          "url": "https://github.com/storybookjs/addon-designs"
+        },
+        {
+          "type": "bookmark",
+          "title": "ruucm/shadergradient: Create beautiful moving gradients on Framer, Figma and React",
+          "url": "https://github.com/ruucm/shadergradient"
+        },
+        {
+          "type": "bookmark",
+          "title": "figma/code-connect: A tool for connecting your design system components in code with your design system in Figma",
+          "url": "https://github.com/figma/code-connect"
+        },
+        {
+          "type": "bookmark",
+          "title": "reshaped-ui/reshaped: Professionally crafted React & Figma components for building beautiful products or starting your own design system",
+          "url": "https://github.com/reshaped-ui/reshaped?tab=readme-ov-file"
+        },
+        {
+          "type": "bookmark",
+          "title": "react-figma/react-figma: ⚛️ A React renderer for Figma",
+          "url": "https://github.com/react-figma/react-figma"
+        },
+        {
+          "type": "bookmark",
+          "title": "Figma-Linux/figma-linux: Figma is the first interface design tool based in the browser, making it easier for teams to create software. Join us in https://t.me/figma_linux",
+          "url": "https://github.com/Figma-Linux/figma-linux"
+        },
+        {
+          "type": "bookmark",
+          "title": "BuilderIO/micro-agent: An AI agent that writes (actually useful) code for you",
+          "url": "https://github.com/BuilderIO/micro-agent"
+        },
+        {
+          "type": "bookmark",
+          "title": "bernaferrari/FigmaToCode: Generate responsive pages and apps on HTML, Tailwind, Flutter and SwiftUI.",
+          "url": "https://github.com/bernaferrari/FigmaToCode"
+        },
+        {
+          "type": "bookmark",
+          "title": "themesberg/flowbite: Open-source UI component library and front-end development framework based on Tailwind CSS",
+          "url": "https://github.com/themesberg/flowbite"
+        },
+        {
+          "type": "bookmark",
+          "title": "GLips/Figma-Context-MCP: MCP server to provide Figma layout information to AI coding agents like Cursor",
+          "url": "https://github.com/GLips/Figma-Context-MCP"
+        }
+      ]
+    },
+    {
+      "type": "folder",
+      "title": "Illustration & Icons",
+      "children": [
+        {
+          "type": "bookmark",
+          "title": "React icons search results",
+          "url": "https://react-icons.github.io/react-icons/search/"
+        },
+        {
+          "type": "bookmark",
+          "title": "microsoft/vscode-icons: Icons for Visual Studio Code",
+          "url": "https://github.com/microsoft/vscode-icons"
+        },
+        {
+          "type": "bookmark",
+          "title": "iconoir-icons/iconoir: An open source icons library with 1600+ icons, supporting React, React Native, Flutter, Vue, Figma, and Framer.",
+          "url": "https://github.com/iconoir-icons/iconoir"
+        },
+        {
+          "type": "bookmark",
+          "title": "dicebear/dicebear: DiceBear is an avatar library for designers and developers. 🌍",
+          "url": "https://github.com/dicebear/dicebear"
+        },
+        {
+          "type": "bookmark",
+          "title": "astrit/css.gg: 700+ Pure CSS, SVG & Figma UI Icons, 6000+ glyphs, patterns, colors and layouts.",
+          "url": "https://github.com/astrit/css.gg"
+        }
+      ]
+    },
+    {
+      "type": "folder",
+      "title": "Layout",
+      "children": [
+        {
+          "type": "bookmark",
+          "title": "Deconstructing Designs",
+          "url": "https://codingfordesignersbook.com/deconstructing-designs/"
+        }
+      ]
+    },
+    {
+      "type": "folder",
+      "title": "Portfolios",
+      "children": [
+        {
+          "type": "bookmark",
+          "title": "One Page Portfolio Websites",
+          "url": "https://onepagelove.com/inspiration/portfolio"
+        }
+      ]
+    },
+    {
+      "type": "folder",
+      "title": "Systems",
+      "children": [
+        {
+          "type": "bookmark",
+          "title": "MohamedYoussouf/Design-Resources: A curated list of design resources from design templates, stock photos, icons, colors, and much more.",
+          "url": "https://github.com/MohamedYoussouf/Design-Resources"
+        },
+        {
+          "type": "bookmark",
+          "title": "styleguide | Style guides for Google-originated open-source projects",
+          "url": "https://google.github.io/styleguide/shellguide.html#s4.2-function-comments"
+        },
+        {
+          "type": "bookmark",
+          "title": "Open design systems from the Figma Community",
+          "url": "https://www.designsystems.com/open-design-systems/"
+        },
+        {
+          "type": "bookmark",
+          "title": "Free Design System Templates from Notion | Notion Marketplace",
+          "url": "https://www.notion.com/templates/category/free-design-system-templates"
+        },
+        {
+          "type": "bookmark",
+          "title": "GUIdebook: Graphical User Interface gallery",
+          "url": "https://guidebookgallery.org/"
+        },
+        {
+          "type": "bookmark",
+          "title": "Design Systems Repo | A Collection of Design System Resources",
+          "url": "https://designsystemsrepo.com/design-systems/"
+        }
+      ]
+    },
+    {
+      "type": "folder",
+      "title": "Typography",
+      "children": [
+        {
+          "type": "bookmark",
+          "title": "A Pocket Guide to Master Every Day’s Typographic Adventures",
+          "url": "http://www.typogui.de/"
+        },
+        {
+          "type": "bookmark",
+          "title": "Diatype — Dinamo Typefaces",
+          "url": "https://abcdinamo.com/typefaces/diatype"
+        },
+        {
+          "type": "bookmark",
+          "title": "Type Scale Font Ratios: Master Typography Basics",
+          "url": "https://artattackk.com/blogs/ui-ux/type-scale-ratio/"
+        },
+        {
+          "type": "bookmark",
+          "title": "Dropdown – Carbon Design System",
+          "url": "https://carbondesignsystem.com/components/dropdown/usage/"
+        },
+        {
+          "type": "bookmark",
+          "title": "🔠 Font Scaling in React Native — A Responsive Typography Solution - DEV Community",
+          "url": "https://dev.to/ikecruz/font-scaling-in-react-native-a-responsive-typography-solution-46j4"
+        },
+        {
+          "type": "bookmark",
+          "title": "Grab these 20 Free Design Ebooks to Boost Your Design Skills | Eagle Blog",
+          "url": "https://en.eagle.cool/blog/post/free-design-ebooks"
+        },
+        {
+          "type": "bookmark",
+          "title": "Aktiv Grotesk | Adobe Fonts",
+          "url": "https://fonts.adobe.com/fonts/aktiv-grotesk?as_campaign=a8192&as_camptype=&as_channel=affiliate&as_source=partnerize&clickref=1100lBAnrSG8&mv2=pz&mv=affiliate#licensing-section"
+        },
+        {
+          "type": "bookmark",
+          "title": "Neue Haas Grotesk | Adobe Fonts",
+          "url": "https://fonts.adobe.com/fonts/neue-haas-grotesk?as_campaign=a8192&as_camptype=&as_channel=affiliate&as_source=partnerize&clickref=1101lBNtLCYG&mv2=pz&mv=affiliate"
+        },
+        {
+          "type": "bookmark",
+          "title": "How to Use Fonts - Google Fonts",
+          "url": "https://fonts.google.com/download/next-steps?preview.text=Nothing%20is%20as%20undervalued%20and%20unregarded%20as%20time.%C2%A0&categoryFilters=Technology:%2FTechnology%2FVariable;Serif:%2FSerif%2F*,%2FSlab%2F*"
+        },
+        {
+          "type": "bookmark",
+          "title": "Fonts In Use - Fonts In Use",
+          "url": "https://fontsinuse.com/"
+        },
+        {
+          "type": "bookmark",
+          "title": "Fontsource",
+          "url": "https://fontsource.org/"
+        },
+        {
+          "type": "bookmark",
+          "title": "Jolg42/awesome-typography: ✏︎ Curated list about digital typography 🔥",
+          "url": "https://github.com/Jolg42/awesome-typography"
+        },
+        {
+          "type": "bookmark",
+          "title": "RandomMaerks/Overused-Grotesk: A variable sans serif typeface inspired by the classic neo-grotesk Swiss design",
+          "url": "https://github.com/RandomMaerks/Overused-Grotesk"
+        },
+        {
+          "type": "bookmark",
+          "title": "clagnut/webtypography: The source code for WebTypography.net, a practical guide to web typography.",
+          "url": "https://github.com/clagnut/webtypography"
+        },
+        {
+          "type": "bookmark",
+          "title": "fontsource/fontsource: Self-host Open Source fonts in neatly bundled NPM packages.",
+          "url": "https://github.com/fontsource/fontsource"
+        },
+        {
+          "type": "bookmark",
+          "title": "google/fonts: Font files available from Google Fonts, and a public issue tracker for all things Google Fonts",
+          "url": "https://github.com/google/fonts?tab=readme-ov-file"
+        },
+        {
+          "type": "bookmark",
+          "title": "oomol-lab/pdf-craft: PDF craft can convert PDF files into various other formats. This project will focus on processing PDF files of scanned books.",
+          "url": "https://github.com/oomol-lab/pdf-craft"
+        },
+        {
+          "type": "bookmark",
+          "title": "ryangoree/gud-typescale: A type scale generator heavily inspired by the Typographic Scale Calculator from Jean-Lou Désiré.",
+          "url": "https://github.com/ryangoree/gud-typescale"
+        },
+        {
+          "type": "bookmark",
+          "title": "Markdown Guide | Joplin",
+          "url": "https://joplinapp.org/help/apps/markdown/"
+        },
+        {
+          "type": "bookmark",
+          "title": "https://learn.microsoft.com/pdf?url=https%3A%2F%2Flearn.microsoft.com%2Fen-us%2Ftypography%2Ftoc.json",
+          "url": "https://learn.microsoft.com/pdf?url=https%3A%2F%2Flearn.microsoft.com%2Fen-us%2Ftypography%2Ftoc.json"
+        },
+        {
+          "type": "bookmark",
+          "title": "PP Museum - Masterfully crafted humanist Sans - Free to Try Font – Pangram Pangram Foundry",
+          "url": "https://pangrampangram.com/products/museum"
+        },
+        {
+          "type": "bookmark",
+          "title": "Tailwind Typography - Play",
+          "url": "https://play.tailwindcss.com/uj1vGACRJA?layout=preview"
+        },
+        {
+          "type": "bookmark",
+          "title": "Home | Pro Web Type by Donny Truong",
+          "url": "https://prowebtype.com/"
+        },
+        {
+          "type": "bookmark",
+          "title": "OpenType Feature Freezer: Make Advanced Typography Accessible Everywhere | fonttools-opentype-feature-freezer",
+          "url": "https://twardoch.github.io/fonttools-opentype-feature-freezer/"
+        },
+        {
+          "type": "bookmark",
+          "title": "Resources for Good Typography Practice",
+          "url": "https://type-ed.com/resources"
+        },
+        {
+          "type": "bookmark",
+          "title": "Typescale - Create stunning typography, generate CSS, and find inspiration.",
+          "url": "https://typescale.com/"
+        },
+        {
+          "type": "bookmark",
+          "title": "Typescale",
+          "url": "https://typescale.io/"
+        },
+        {
+          "type": "bookmark",
+          "title": "Type Scale - Typography System Tool",
+          "url": "https://typescale.net/"
+        },
+        {
+          "type": "bookmark",
+          "title": "https://work.iwgplc.com/Giudelines/No18%20Brand%20style%20guide.pdf",
+          "url": "https://work.iwgplc.com/Giudelines/No18%20Brand%20style%20guide.pdf"
+        },
+        {
+          "type": "bookmark",
+          "title": "Axis-Praxis: New font: Voto Serif GX, a 3-axis variable adaptation of Noto Serif",
+          "url": "https://www.axis-praxis.org/blog/2016-11-28/12/new-font-voto-serif-gx-a-3-axis-variable-adaptation-of-noto-serif"
+        },
+        {
+          "type": "bookmark",
+          "title": "Dalton Maag | Font Library: Aktiv Grotesk",
+          "url": "https://www.daltonmaag.com/font-library/aktiv-grotesk.html#retail"
+        },
+        {
+          "type": "bookmark",
+          "title": "LGC Type Scale - Layout Tools",
+          "url": "https://www.layoutgridcalculator.com/type-scale/"
+        },
+        {
+          "type": "bookmark",
+          "title": "Typography Guidelines And References — Smashing Magazine",
+          "url": "https://www.smashingmagazine.com/2012/07/typography-guidelines-and-references/"
+        },
+        {
+          "type": "bookmark",
+          "title": "TYPE BY: Arnhem",
+          "url": "https://www.typeby.com/fonts/arnhem"
+        },
+        {
+          "type": "bookmark",
+          "title": "The Best Typography Resources for 2025 · Typewolf",
+          "url": "https://www.typewolf.com/resources"
+        },
+        {
+          "type": "bookmark",
+          "title": "A Review of the Best Typography Books for Designers in 2025 · Typewolf",
+          "url": "https://www.typewolf.com/typography-books"
+        },
+        {
+          "type": "bookmark",
+          "title": "A Beginner's Guide to Typography: The Basics You Need to Know - Zeka Design",
+          "url": "https://www.zekagraphic.com/typography-design-beginner-guide/"
+        }
+      ]
+    },
+    {
+      "type": "folder",
+      "title": "Video Generation",
+      "children": [
+        {
+          "type": "bookmark",
+          "title": "Synthesia: #1 AI Video Platform for Business",
+          "url": "https://www.synthesia.io/"
+        }
+      ]
+    }
+  ]
+}

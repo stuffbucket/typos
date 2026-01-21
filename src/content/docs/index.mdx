@@ -1,0 +1,56 @@
+---
+title: Design Resources
+description: A curated collection of design resources for developers and designers
+template: splash
+hero:
+  tagline: Typography, icons, components, and systems for builders.
+  image:
+    file: ../../../public/hero-illustration.png
+    alt: Stylized illustration of people walking with devices
+  actions:
+    - text: Browse Categories
+      link: /typos/typography/
+      icon: right-arrow
+      variant: primary
+    - text: View on GitHub
+      link: https://github.com/stuffbucket/typos
+      icon: external
+      variant: secondary
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+## Categories
+
+<CardGrid>
+  <LinkCard
+    title="Typography"
+    href="/typos/typography/"
+    description="Font resources, type scales, and typography guides for beautiful text."
+  />
+  <LinkCard
+    title="CSS"
+    href="/typos/css/"
+    description="CSS tools, parsers, and layout libraries for styling."
+  />
+  <LinkCard
+    title="Icons & Illustration"
+    href="/typos/icons/"
+    description="Icon libraries and avatar generators for visual elements."
+  />
+  <LinkCard
+    title="Figma to Code"
+    href="/typos/figma/"
+    description="Tools for bridging design and development workflows."
+  />
+  <LinkCard
+    title="Components"
+    href="/typos/components/"
+    description="UI component libraries for building interfaces."
+  />
+  <LinkCard
+    title="Design Systems"
+    href="/typos/systems/"
+    description="Resources for building and maintaining design systems."
+  />
+</CardGrid>

@@ -7,17 +7,6 @@ Modern CSS tooling has evolved beyond preprocessors. This collection covers pars
 
 ---
 
-## Overview
-
-| Category   | Tools       | Use Case                                        |
-| ---------- | ----------- | ----------------------------------------------- |
-| CSS-in-JS  | Compiled    | Zero-runtime styling with static extraction     |
-| Parsing    | CSSTree     | Building tools that analyze or transform CSS    |
-| Layout     | Yoga, Taffy | Cross-platform layout engines for native apps   |
-| Conversion | Transform   | Converting between CSS, JSON, and other formats |
-
----
-
 ## CSS-in-JS
 
 ### Compiled CSS-in-JS
@@ -84,6 +73,17 @@ A modern Rust alternative to Yoga with a focus on correctness and performance.
 - Full Flexbox and CSS Grid support
 - WebAssembly compatible
 - Actively maintained with excellent documentation
+
+---
+
+## Tools
+
+| Category   | Tools       | Use Case                                        |
+| ---------- | ----------- | ----------------------------------------------- |
+| CSS-in-JS  | Compiled    | Zero-runtime styling with static extraction     |
+| Parsing    | CSSTree     | Building tools that analyze or transform CSS    |
+| Layout     | Yoga, Taffy | Cross-platform layout engines for native apps   |
+| Conversion | Transform   | Converting between CSS, JSON, and other formats |
 
 ---
 
